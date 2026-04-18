@@ -1,0 +1,11 @@
+import { SvgIcon, type SvgIconProps } from "@mui/material";
+import { memo } from "react";
+
+export const {{componentName}} = memo((props: SvgIconProps) => {
+return (
+<SvgIcon viewBox="{{svgViewBox}}" {{#if svgWidthNumber}} sx={ { width: {{svgWidthNumber}}, height: {{svgHeightNumber}},
+    ...props.sx } } {{else}} sx={props.sx} {{/if}} {...props}>
+    {{{jsxChildren}}}
+</SvgIcon>
+);
+});

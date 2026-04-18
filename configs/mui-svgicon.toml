@@ -1,0 +1,11 @@
+typescript = true
+prettier = true
+
+expand-props = "none"
+
+template = "../templates/mui-svgicon.hbs"
+inputs = ["../src"]
+out-dir = "../generated"
+
+[replace-attr-values]
+".08" = "{0.08}"

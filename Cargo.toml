@@ -1,0 +1,23 @@
+[package]
+name = "oxc-svgr"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+clap = { version = "4.5.48", features = ["derive"] }
+convert_case = "0.8.0"
+globwalk = "0.9.1"
+handlebars = "6.3.2"
+indexmap = { version = "2.11.0", features = ["serde"] }
+oxc_allocator = "0.126.0"
+oxc_codegen = "0.126.0"
+oxc_parser = "0.126.0"
+oxc_span = "0.126.0"
+regex = "1.11.2"
+roxmltree = "0.20.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+serde_yaml = "0.9.34+deprecated"
+thiserror = "2.0.16"
+toml = "0.9.7"
